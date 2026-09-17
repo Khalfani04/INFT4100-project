@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data & models (versioned separately — Week 9 / MLflow)
+data/
+models/
+
+# Course project folders added in later weeks
+api/
+loadtest/
+
+# Secrets / local env
+.env
