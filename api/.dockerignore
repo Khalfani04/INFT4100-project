@@ -1,0 +1,13 @@
+# Keep the build context small and secret-free
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+.git
+.gitignore
+.venv/
+*.ipynb
+.ipynb_checkpoints/
+docker-compose.yml
+k8s-deployment.yaml

@@ -8,9 +8,15 @@ __pycache__/
 data/
 models/
 
-# Course project folders added in later weeks
-api/
-loadtest/
+# Course project folders added in later weeks: keep the code, skip the model copy and load-test output
+api/*.joblib
+loadtest/results*
 
 # Secrets / local env
 .env
+
+# Week 9 MLflow local store
+mlflow.db
+mlruns/
+mlartifacts/
+.pytest_cache/
