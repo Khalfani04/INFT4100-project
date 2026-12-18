@@ -20,3 +20,6 @@ mlflow.db
 mlruns/
 mlartifacts/
 .pytest_cache/
+
+# Report lives outside the repo (submitted separately)
+INFT41000_CourseProject_Norman_Khalfani.docx
